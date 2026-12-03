@@ -24,4 +24,10 @@
   <url><loc>https://nanemones.github.io/clipvault/web-to-obsidian-markdown.html</loc><priority>0.9</priority></url>
   <url><loc>https://nanemones.github.io/clipvault/print-webpage-clean-pdf.html</loc><priority>0.9</priority></url>
   <url><loc>https://nanemones.github.io/clipvault/zh-tw.html</loc><priority>0.9</priority></url>
+  <url><loc>https://nanemones.github.io/pdfvault/delete-pdf-pages-offline.html</loc><priority>0.9</priority></url>
+  <url><loc>https://nanemones.github.io/pdfvault/add-page-numbers-pdf-offline.html</loc><priority>0.9</priority></url>
+  <url><loc>https://nanemones.github.io/pdfvault/remove-pdf-metadata-offline.html</loc><priority>0.9</priority></url>
+  <url><loc>https://nanemones.github.io/pdfvault/zh-tw-delete-pdf.html</loc><priority>0.9</priority></url>
+  <url><loc>https://nanemones.github.io/pdfvault/zh-tw-page-numbers.html</loc><priority>0.9</priority></url>
+  <url><loc>https://nanemones.github.io/pdfvault/zh-tw-strip-metadata.html</loc><priority>0.9</priority></url>
 </urlset>
